@@ -1,0 +1,33 @@
+.Cities {
+    background-color: lightblue;
+    padding: 20px;
+    width: 200px;
+}
+
+.Cities li {
+    background-color: white;
+    margin-top: 5px;
+}
+
+.Fruit {
+    background-color: lightpink;
+    padding: 30px;
+    width: 200px;
+}
+
+.Classmates li {
+    background-color: lightgreen;
+    margin-top: 5px;
+    width: 200px;
+}
+
+.Shows {
+    background-color: yellow;
+    padding: 25px;
+    width: 200px;
+}
+
+.Shows li {
+    background-color: white;
+    margin-top: 5px;
+}
